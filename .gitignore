@@ -1,0 +1,7 @@
+node_modules/
+desktop/node_modules/
+android/build/
+*.apk
+*.idsig
+*.keystore
+import/

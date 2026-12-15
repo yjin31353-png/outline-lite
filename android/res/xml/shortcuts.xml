@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="sc_daily_static"
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_daily"
+        android:shortcutShortLabel="@string/sc_daily_short"
+        android:shortcutLongLabel="@string/sc_daily_long">
+        <intent
+            android:action="com.jinyuchen.gang.OPEN_DAILY"
+            android:targetPackage="com.jinyuchen.gang"
+            android:targetClass="com.jinyuchen.gang.MainActivity">
+            <extra android:name="daily" android:value="true" />
+        </intent>
+    </shortcut>
+</shortcuts>

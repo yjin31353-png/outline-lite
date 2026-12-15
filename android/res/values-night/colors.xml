@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 系统深色时自动套这一套 -->
+    <color name="window_bg">#1E1E25</color>
+    <color name="accent">#7EA8F0</color>
+
+    <color name="widget_bg">#1C1C22</color>
+    <color name="widget_line">#2C2C36</color>
+    <color name="widget_date">#ECECF2</color>
+    <color name="widget_week">#8E8EC8</color>
+    <color name="widget_label">#8FA9F5</color>
+    <color name="widget_preview">#8B8B99</color>
+</resources>

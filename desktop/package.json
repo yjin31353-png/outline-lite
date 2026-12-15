@@ -1,0 +1,11 @@
+{
+  "name": "gang-desktop",
+  "version": "1.0.0",
+  "description": "纲 · 结构化大纲文档",
+  "main": "main.js",
+  "author": "jinyuchen",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron ."
+  }
+}

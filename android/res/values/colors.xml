@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 窗口 / 状态栏底色：浅色 -->
+    <color name="window_bg">#FFFDF8</color>
+    <color name="accent">#5B5BF5</color>
+
+    <!-- 桌面小部件：浅色 -->
+    <color name="widget_bg">#FFFFFF</color>
+    <color name="widget_line">#ECECF2</color>
+    <color name="widget_date">#17171C</color>
+    <color name="widget_week">#8D8DC0</color>
+    <color name="widget_label">#5B5BF5</color>
+    <color name="widget_preview">#9A9AA8</color>
+</resources>

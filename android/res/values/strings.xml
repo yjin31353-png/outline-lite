@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">纲</string>
+    <string name="widget_desc">今天的每日文档，点一下就开始写</string>
+    <string name="sc_daily_short">例行日记</string>
+    <string name="sc_daily_long">打开今日例行日记</string>
+</resources>
